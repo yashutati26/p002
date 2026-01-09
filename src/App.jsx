@@ -15,11 +15,14 @@ class App extends Component {
   render() {
   
     const{data}=this.state;
-    const BASEURL=import.meta.env.BASE_URL;
+    const BASEURL=import.meta.env.BASE_URL; 
     return (
       <div className='app'>
         <div className='profile'>
-          <img src={BASEURL + "user.png"} alt='' />
+         
+         
+         <img src={`${BASEURL}images/pfp.jpg`} alt="" />
+
           <div className='info'>
             <legend className='name'>{data.name}</legend>
             <legend className='role'>{data.role}</legend>
